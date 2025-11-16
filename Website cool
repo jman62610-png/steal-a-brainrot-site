@@ -1,0 +1,230 @@
+/steal-a-brainrot-site
+│
+├── index.html
+├── brainrots.html
+├── about.html
+├── styles.css
+├── script.js
+└── /images
+    ├── skibidi.jpg
+    ├── ohio.jpg
+    ├── npc.jpg
+    ├── fanum.jpg
+    ├── sigma.jpg
+    └── goofy.jpg
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+header {
+    background: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #ff4dd8;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #ff4dd8;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #ffd1f7;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ff4dd8;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.card {
+    display: flex;
+    background: #1e1e1e;
+    border: 2px solid #ff4dd8;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #ff4dd8;
+}
+
+.card img {
+    width: 140px;
+    height: 140px;
+    border-radius: 10px;
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a1a1a;
+    margin-top: 40px;
+    border-top: 3px solid #ff4dd8;
+}
+
+.fade-in {
+    animation: fadein 1s ease forwards;
+}
+
+@keyframes fadein {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".card").forEach((card, i) => {
+        setTimeout(() => {
+            card.classList.add("fade-in");
+        }, i * 150);
+    });
+});
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Steal a Brainrot – Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Steal a Brainrot Wiki</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="brainrots.html">Brainrots</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Welcome to the Brainrot Wiki!</h2>
+    <p>Explore every brainrot in the Roblox game <b>Steal a Brainrot</b> with animations, thumbnails, and descriptions.</p>
+</div>
+
+<footer>
+    Fan-made site • Not affiliated with Roblox
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brainrots</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Brainrot List</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="brainrots.html">Brainrots</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="images/skibidi.jpg">
+        <div>
+            <h2>Skibidi Brainrot</h2>
+            <p>Fast chaotic dance animation based on the Skibidi meme.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/ohio.jpg">
+        <div>
+            <h2>Ohio Aura</h2>
+            <p>A chaotic effect giving you "Ohio energy" with glitchy movements.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/npc.jpg">
+        <div>
+            <h2>NPC Walk</h2>
+            <p>A stiff, robotic walk cycle that makes you look like a background NPC.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/sigma.jpg">
+        <div>
+            <h2>Sigma Stare</h2>
+            <p>Intense stare animation with dramatic zoom and music.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/fanum.jpg">
+        <div>
+            <h2>Fanum Tax</h2>
+            <p>Steal items dramatically from other players.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/goofy.jpg">
+        <div>
+            <h2>Goofy Ahh Walk</h2>
+            <p>A silly exaggerated walk with meme sound effects.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    Fan-made site • Not affiliated with Roblox
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>About This Site</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="brainrots.html">Brainrots</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>What is Steal a Brainrot?</h2>
+    <p>Steal a Brainrot is a Roblox game where players steal, use, and show off meme animations called brainrots.</p>
+</div>
+
+<footer>
+    Fan-made site • Not affiliated with Roblox
+</footer>
+
+</body>
+</html>
